@@ -83,6 +83,7 @@ Starts the Vite playground on http://localhost:3000 and opens `MarkdownComposer`
 | `bun format`            | Formats all files using Prettier according to .prettierrc rules                                     |
 | `bun format:check`      | Checks if files are formatted according to Prettier rules                                           |
 | `bun security:check`    | Audits all deps for new CVEs vs baseline, fails on high severity (`cve-lite-cli`)                   |
+| `bun security:check:all` | Lists every CVE, ignoring `.cve-lite/baseline.json` (`bun audit`, fails on any finding) |
 | `bun habit:hooks`       | Runs habit-hooks against the `main` branch (`habit-hooks --branch main`)                            |
 | `bun habit:snoozed`     | Lists the currently snoozed habit-hooks findings (`.habit-hooks/snooze.json`)                       |
 | `bun build`             | Cleans `dist`, then Vite library build (`src/index.ts` → `dist/`)                                   |

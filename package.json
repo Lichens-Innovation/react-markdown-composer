@@ -46,7 +46,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "security:check": "npx --yes cve-lite-cli@latest . --fail-on high --ratchet --verbose",
-    "security:check:all": "npx --yes cve-lite-cli@latest . --fail-on high --verbose --all",
+    "security:check:all": "bun audit",
     "habit:hooks": "habit-hooks --branch main",
     "habit:snoozed": "habit-snooze --list",
     "habit:install": "sh scripts/install-habit-hooks.sh",
