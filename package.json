@@ -4,7 +4,10 @@
   "description": "Reusable React component for composing markdown.",
   "author": "Lichens Innovation",
   "license": "MIT",
-  "repository": "https://github.com/Lichens-Innovation/react-markdown-composer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lichens-Innovation/react-markdown-composer.git"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
