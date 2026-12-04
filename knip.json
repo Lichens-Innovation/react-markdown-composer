@@ -10,6 +10,7 @@
   "ignoreDependencies": [
     "@commitlint/config-conventional",
     "@semantic-release/github",
+    "@semantic-release/npm",
     "jscpd",
     "lint-staged",
     "ts-morph",

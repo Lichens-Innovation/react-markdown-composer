@@ -68,7 +68,7 @@ export default tseslint.config(
       // eslint-plugin-react@7.37.5's "detect" path crashes under ESLint 10 flat config
       // (TypeError: contextOrFilename.getFilename is not a function) when it hits a
       // JSXFragment node — pin explicitly to sidestep that code path.
-      react: { version: "19.2.8" },
+      react: { version: "19.3.1" },
     },
     rules: {
       ...reactHooks.configs.recommended.rules,
