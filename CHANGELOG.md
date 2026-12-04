@@ -1,3 +1,9 @@
+## [1.6.4](https://github.com/Lichens-Innovation/react-markdown-composer/compare/v1.6.3...v1.6.4) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** relax engines.node to >=24 and pin dev Node in .nvmrc ([4d206f8](https://github.com/Lichens-Innovation/react-markdown-composer/commit/4d206f8948a85fe566edad15bd08d0644930f522))
+
 ## [1.6.3](https://github.com/Lichens-Innovation/react-markdown-composer/compare/v1.6.2...v1.6.3) (2026-12-04)
 
 ### Bug Fixes
