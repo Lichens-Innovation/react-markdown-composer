@@ -1,3 +1,9 @@
+## [1.6.5](https://github.com/Lichens-Innovation/react-markdown-composer/compare/v1.6.4...v1.6.5) (2026-12-04)
+
+### Bug Fixes
+
+* **release:** republish engines change missed by failed v1.6.4 npm publish ([0ecaf10](https://github.com/Lichens-Innovation/react-markdown-composer/commit/0ecaf10a166acda6745635d3e960da26216d1dd1))
+
 ## [1.6.4](https://github.com/Lichens-Innovation/react-markdown-composer/compare/v1.6.3...v1.6.4) (2026-12-04)
 
 ### Bug Fixes
