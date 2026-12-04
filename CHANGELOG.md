@@ -1,3 +1,9 @@
+## [1.6.3](https://github.com/Lichens-Innovation/react-markdown-composer/compare/v1.6.2...v1.6.3) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** bump dependencies and fix dompurify CVEs ([eb4c904](https://github.com/Lichens-Innovation/react-markdown-composer/commit/eb4c904766fe945dd38895fc448c75cd12880b25))
+
 ## [1.6.2](https://github.com/Lichens-Innovation/react-markdown-composer/compare/v1.6.1...v1.6.2) (2026-10-22)
 
 
