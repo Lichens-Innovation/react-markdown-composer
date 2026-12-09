@@ -80,7 +80,7 @@
   "devDependencies": {
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
-    "@lichens-innovation/eslint-plugin-coding-guide": "2.4.2",
+    "@lichens-innovation/eslint-plugin-coding-guide": "2.5.0",
     "@semantic-release/changelog": "7.0.0",
     "@semantic-release/exec": "7.1.0",
     "@semantic-release/git": "11.0.1",
@@ -106,7 +106,7 @@
     "husky": "9.1.7",
     "jscpd": "5.4.3",
     "jsdom": "31.0.1",
-    "knip": "6.51.1",
+    "knip": "6.52.0",
     "lint-staged": "17.6.3",
     "npm-package-json-lint": "11.4.0",
     "patch-package": "8.0.1",
