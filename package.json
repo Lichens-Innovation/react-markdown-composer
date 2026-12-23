@@ -31,8 +31,8 @@
     "registry": "https://registry.npmjs.org/"
   },
   "engines": {
-    "node": ">=24",
-    "bun": ">=1.2.0"
+    "node": "v26.15.1",
+    "bun": "1.5.0"
   },
   "packageManager": "bun@1.4.5",
   "scripts": {
